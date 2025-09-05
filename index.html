@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Animated Credit Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card" id="card">
+      <div class="front">
+        <div class="chip"></div>
+        <div class="number" id="card-number">#### #### #### ####</div>
+        <div class="name" id="card-name">CARDHOLDER NAME</div>
+        <div class="expiry" id="card-expiry">MM/YY</div>
+      </div>
+      <div class="back">
+        <div class="strip"></div>
+        <div class="cvv-box" id="card-cvv">CVV</div>
+      </div>
+    </div>
+
+    <form>
+      <input type="text" maxlength="19" placeholder="Card Number" id="input-number">
+      <input type="text" placeholder="Name" id="input-name">
+      <input type="text" maxlength="5" placeholder="MM/YY" id="input-expiry">
+      <input type="text" maxlength="3" placeholder="CVV" id="input-cvv">
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
